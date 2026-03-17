@@ -1,0 +1,10 @@
+com\example\onboarding\controller\OnboardingController.class
+com\example\onboarding\model\ClientProfile.class
+com\example\onboarding\controller\AiController.class
+com\example\onboarding\model\OnboardingDocumentResponse$OnboardingDocumentResponseBuilder.class
+com\example\onboarding\model\OnboardingDocumentResponse.class
+com\example\onboarding\model\ClientProfile$ClientProfileBuilder.class
+com\example\onboarding\OnboardingApplication.class
+com\example\onboarding\service\AiTestService.class
+com\example\onboarding\exception\GlobalExceptionHandler.class
+com\example\onboarding\service\OnboardingService.class

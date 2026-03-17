@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Onboarding Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for Onboarding -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-user-plus"></i>
+                <h2>Onboarding</h2>
+            </div>
+            <form id="onboardingForm">
+                <div class="form-group">
+                    <label>Client Name</label>
+                    <input type="text" id="clientName" placeholder="e.g. Nexus Corp" required>
+                </div>
+                <div class="form-group">
+                    <label>Industry</label>
+                    <input type="text" id="industry" placeholder="e.g. FinTech" required>
+                </div>
+                <div class="form-group">
+                    <label>Services</label>
+                    <input type="text" id="services" placeholder="e.g. Payments, Analytics">
+                </div>
+                <div class="form-group">
+                    <label>Region</label>
+                    <select id="region">
+                        <option value="Global">Global</option>
+                        <option value="North America">North America</option>
+                        <option value="Europe">Europe</option>
+                        <option value="Asia Pacific">Asia Pacific</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Client Tier</label>
+                    <select id="tier">
+                        <option value="Standard">Standard</option>
+                        <option value="Premium">Premium</option>
+                        <option value="Enterprise">Enterprise</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-generate">
+                    <span>Generate summary</span>
+                </button>
+            </form>
+            <div id="onboardingResult" class="onboarding-result hidden">
+                <h3>Generated Profile</h3>
+                <div class="result-content" id="resultContent"></div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="status-indicator"></div>
+                <h1>AI Assistant</h1>
+            </header>
+            <div class="messages" id="chatMessages">
+                <div class="message ai">
+                    <div class="bubble">Hello! I'm your AI assistant. How can I help you with client onboarding today?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="userInput" placeholder="Ask anything about KYC, compliance..." autocomplete="off">
+                <button id="sendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
